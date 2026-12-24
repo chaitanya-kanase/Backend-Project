@@ -1,10 +1,6 @@
-import dotenv from "dotenv"
-import connectDb from "./db/index.js"
-import { app } from "./app.js"
-
-dotenv.config({
-    path:"./.env"
-})
+import "dotenv/config";
+import connectDb from "./db/index.js";
+import { app } from "./app.js";
 
 connectDb()
 .then(()=>{

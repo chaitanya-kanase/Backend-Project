@@ -3,9 +3,9 @@ import fs from "node:fs/promises"
 import { unlinkSync, existsSync} from "node:fs";
 
 cloudinary.config({
-    cloud_name: "ac5wkrgw",
-    api_key:347198447444779,
-    api_secret:"yLH-E7bBnUCdXiRQzD_nn5kQYz0" // Click 'View API Keys' above to copy your API secret
+    cloud_name: process.env.CLOUDINARY_CLOUD_NAME,
+    api_key:process.env.CLOUDINARY_API_KEY,
+    api_secret:process.env.CLOUDINARY_API_SECRET // Click 'View API Keys' above to copy your API secret
 });
 
 
