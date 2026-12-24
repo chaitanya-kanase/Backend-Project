@@ -3,7 +3,7 @@ import { Video } from "../models/video.model.js"
 import { Subscription } from "../models/subscription.model.js"
 import { Like } from "../models/like.model.js"
 
-import { apiResponse } from "../utils/ApiResponse.js"
+import { apiResponse } from "../utils/apiResponse.js"
 import { asyncHandeler } from "../utils/asyncHandeler.js"
 
 

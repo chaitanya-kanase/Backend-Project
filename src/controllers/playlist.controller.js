@@ -1,8 +1,8 @@
 import mongoose, { isValidObjectId } from "mongoose"
 import { Playlist } from "../models/playlist.model.js"
 import { Video } from "../models/video.model.js"
-import { apiError } from "../utils/ApiError.js"
-import { apiResponse } from "../utils/ApiResponse.js"
+import { apiError } from "../utils/apiError.js"
+import { apiResponse } from "../utils/apiResponse.js"
 import { asyncHandeler } from "../utils/asyncHandeler.js"
 
 
